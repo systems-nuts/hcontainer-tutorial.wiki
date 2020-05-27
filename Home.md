@@ -39,7 +39,7 @@ CRIU enables checkpoint and restart among machines with the same CPU. Heterogene
     + https://github.com/systems-nuts/criu-het/tree/crit-in-criu (default branch)
     + https://github.com/systems-nuts/criu-het/tree/heterogeneous-simplified
     + How to start https://github.com/systems-nuts/criu-het/wiki
-* Docker scripts and demo https://github.com/systems-nuts/hcontainer-docker
+* Docker scripts and demo https://github.com/systems-nuts/hcontainer-tutorial
 
 ### Microbenchmarks
 * https://github.com/systems-nuts/hcontainer-benchmark
@@ -58,7 +58,7 @@ CRIU enables checkpoint and restart among machines with the same CPU. Heterogene
 
 # Where to start?
 
-Follow the steps described in https://github.com/systems-nuts/hcontainer-docker or in https://github.com/systems-nuts/hcontainer-tutorial to test H-Container with Docker on Amazon AWS. This version doesn't require mcsema.
+Follow the steps described at https://github.com/systems-nuts/hcontainer-tutorial to test H-Container with Docker on Amazon AWS. This version doesn't require mcsema.
 
 # Contacts
 
