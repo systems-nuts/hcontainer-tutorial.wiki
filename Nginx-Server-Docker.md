@@ -81,4 +81,3 @@ docker container start --checkpoint simple 10877d6d99969b4bdc0a4fc1dc144615cb1e0
 
 docker ps
 ```
-More detail please follow [Tutorial](https://github.com/systems-nuts/hcontainer-tutorial)
