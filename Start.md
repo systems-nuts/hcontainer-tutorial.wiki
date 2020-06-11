@@ -3,7 +3,7 @@ In order to successfully run the H-Container docker migration experiment, please
 
 ## Pre-requisites
 
-1. Recommended Systems/AMIs: Linux 4.15.0-1043-aws #45-Ubuntu 18.04 LTS **x86_64** and **aarch64**  **Note: For Ubuntu 20.04 LTS user, the pre-requites package of CRIU-HET is different, please following this** [Here](https://github.com/systems-nuts/criu-het/wiki/CRIUHET-Installation) 
+1. Recommended Systems/AMIs: Linux 4.15.0-1043-aws #45-Ubuntu 18.04 LTS **x86_64** and **aarch64**  <br>**Note: For Ubuntu 20.04 LTS user, the pre-requites package of CRIU-HET is different, please following this** [Here](https://github.com/systems-nuts/criu-het/wiki/CRIUHET-Installation) 
 
 2. In order to do migration in AWS machines, both of your machines need to have an ssh-keygen setup. Since it is impossible to log in to your AWS machine without a public key. AWS will give you a public key, but in order to run the script successfully, highly recommend user to set up ssh-keygen in your machines.
 ```bash
