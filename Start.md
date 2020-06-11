@@ -45,51 +45,24 @@ sudo apt-get install docker-ce=5:18.09.6~3-0~ubuntu-bionic docker-ce-cli=5:18.09
 $ sudo docker run hello-world 
 ```
 
-6. Turn on the Docker experimental feature and add the following (if daemon.json file does not exist, create it):
+6. Turn on the Docker experimental feature and add the following (if daemon.json file does not exist, create it) and then restart the docker service:
 ```bash
 vim /etc/docker/daemon.json (docker daemon configration file)
 
 {
 	"experimental": true
 }
-```
-7. Restart Docker
-```bash
+
 service docker restart
 ```
-8. Place/install the following repositories in a different directory on your machine:
+8. Place/install the following repositories in your machine:
 
-	a. CRIU (criu.org)
+	a. [CRIU-HET](https://github.com/systems-nuts/criu-het/wiki)
 	
-	i. Install CRIU dependendies:
-	```bash
-	$ sudo apt-get update && sudo apt-get install -y protobuf-c-compiler libprotobuf-c0-dev protobuf-compiler gcc build-essential bsdmainutils python git-core asciidoc make htop git curl supervisor cgroup-lite libapparmor-dev libseccomp-dev libprotobuf-dev libprotobuf-c0-dev protobuf-c-compiler protobuf-compiler python-protobuf libnl-3-dev libcap-dev libaio-dev apparmor libnet1-dev
-	```
-	ii. Clone the h-containers CRIU fork (version heterogeneous-simplified GitID: 4f92d4ad):
-	```bash
-	$ git clone https://github.com/systems-nuts/criu-het.git
-	```
-		
-	iii. Move to the heterogeneous-simplified branch 
-	```bash
-	$ git checkout heterogeneous-simplified
-	```
-		
-	iv: Make CRIU (Please also see the README file inside the criu repository):
-	```bash
-	cd criu-het # (if not already there)
-	make
-	make install
-	```
-
-	b. *popcorn-compiler* (branch: criu) - If you want to use Popcorn Compiler (harder)
+        -> [CRIU-HET Installation](https://github.com/systems-nuts/criu-het/wiki/CRIUHET-Installation)
+	   	
+	b. [Popcorn-compiler](https://github.com/systems-nuts/popcorn-compiler.git) (branch: criu) - If you want to use Popcorn Compiler (harder)
 	
-	(Please see popcorn-compiler/README for machine prerequisites)
+	(Please see [popcorn-compiler/README](https://github.com/systems-nuts/popcorn-compiler/blob/master/README) for machine prerequisites)
 	
-	(Please see popcorn-compiler/INSTALL for toolchain installation instructions)
-	
-	```bash
-	$ git clone  https://github.com/systems-nuts/popcorn-compiler.git
-	$ git checkout criu
-	```
-
+	(Please see [popcorn-compiler/INSTALL](https://github.com/systems-nuts/popcorn-compiler/blob/master/INSTALL) for toolchain installation instructions)
