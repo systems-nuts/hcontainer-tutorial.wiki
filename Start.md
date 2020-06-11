@@ -59,7 +59,7 @@ service docker restart
 
 	a. [CRIU-HET](https://github.com/systems-nuts/criu-het/wiki)
 	
-        -> [CRIU-HET Installation](https://github.com/systems-nuts/criu-het/wiki/CRIUHET-Installation)
+        [CRIU-HET Installation](https://github.com/systems-nuts/criu-het/wiki/CRIUHET-Installation)
 	   	
 	b. [Popcorn-compiler](https://github.com/systems-nuts/popcorn-compiler.git) (branch: criu) - If you want to use Popcorn Compiler (harder)
 	
