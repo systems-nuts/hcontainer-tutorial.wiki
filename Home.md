@@ -58,7 +58,7 @@ CRIU enables checkpoint and restart among machines with the same CPU. Heterogene
 
 # Where to start?
 
-Follow the steps described at https://github.com/systems-nuts/hcontainer-tutorial to test H-Container with Docker on Amazon AWS. This version doesn't require mcsema. Get [[Start | Start]] 
+Follow the steps described at [[Start | Start]]  to test H-Container with Docker on Amazon AWS. This version doesn't require mcsema. 
 
 # Contacts
 
