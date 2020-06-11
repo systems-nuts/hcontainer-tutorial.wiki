@@ -3,9 +3,9 @@ In order to successfully run the H-Container docker migration experiment, please
 
 ## Pre-requisites
 
-1. Recommended Systems/AMIs: Linux 4.15.0-1043-aws #45-Ubuntu 18.04 LTS **x86_64** and **aarch64**  **Note: For Ubuntu 20.04 LTS user, the pre-requites packege of CRIU-HET is different, please following this** [Here](https://github.com/systems-nuts/criu-het/wiki/CRIUHET-Installation) 
+1. Recommended Systems/AMIs: Linux 4.15.0-1043-aws #45-Ubuntu 18.04 LTS **x86_64** and **aarch64**  **Note: For Ubuntu 20.04 LTS user, the pre-requites package of CRIU-HET is different, please following this** [Here](https://github.com/systems-nuts/criu-het/wiki/CRIUHET-Installation) 
 
-2. Inorder to migrate in AWS machines, both of your machines need to have ssh-keygen setup. Since it is impossible to login to your AWS machine without public key. AWS will give you a public key, but in order to run the script successfully, higtly recomand user to set up ssh-keygen in your machines.
+2. In order to do migration in AWS machines, both of your machines need to have an ssh-keygen setup. Since it is impossible to log in to your AWS machine without a public key. AWS will give you a public key, but in order to run the script successfully, highly recommend user to set up ssh-keygen in your machines.
 ```bash
 $ssh-keygen # keep default storage place, just keep click 'return' until done.  
 #copy the content of ~/.ssh/id_rsa.pub to another machine ～/.ssh/authorizedi_keys
@@ -46,7 +46,7 @@ c) Config the Docker
 
   Turn on the Docker experimental feature and add the following (if daemon.json file does not exist, create it) and then restart the docker service:
 ```bash
-vim /etc/docker/daemon.json (docker daemon configration file)
+vim /etc/docker/daemon.json (docker daemon configuration file)
 
 {
 	"experimental": true
@@ -63,7 +63,7 @@ service docker restart
 
 ## Experiments
 
-We provide three different experiment: 
+We provide three different experiments: 
 1. [[Hello World Docker | Hello World Docker]]
 2. [[Redis Server Docker | Redis Server Docker]]
 3. [[Nginx Server Docker | Nginx Server Docker]]
