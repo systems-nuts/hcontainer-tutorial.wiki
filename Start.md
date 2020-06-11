@@ -1,9 +1,5 @@
 # Get Start
-In order to successfully run the H-Container docker migration experiment, please follow the instructions below. We provided three different experiments. 
-1. Pre-requisites (Current Page)
-2. [[Hello World Docker| Hello World Docker]]
-3. [[Redis Server Docker | Redis Server Docker]]
-4. [[Nginx Server Docker | Nginx Server Docker]]
+In order to successfully run the H-Container docker migration experiment, please follow the instructions below. After you acquire all experiment, you can start to test some [experiment](#Experiment)
 
 ## Pre-requisites
 
@@ -21,8 +17,11 @@ $ ./config.sh
 or
 $ ./config.sh -i 
 ``` 
+a) Install the [CRIU-HET](https://github.com/systems-nuts/criu-het/wiki)
 
-4. Install Docker (version 18.09). **Note: Docker version in both machine should be identical**
+    [Installation](https://github.com/systems-nuts/criu-het/wiki/CRIUHET-Installation) details
+
+b) Install Docker (version 18.09). **Note: Docker version in both machine should be identical**
 ```bash
 #x86
 sudo add-apt-repository \
@@ -39,13 +38,13 @@ sudo add-apt-repository \
 sudo apt-get update
 sudo apt-get install docker-ce=5:18.09.6~3-0~ubuntu-bionic docker-ce-cli=5:18.09.6~3-0~ubuntu-bionic containerd.io -y
 ```
-
-5. Verify Docker is installed correctly by running the hello-world image. (Offical instruction from Docker).
+Verify Docker is installed correctly by running the hello-world image. (Offical instruction from Docker).
 ```bash
 $ sudo docker run hello-world 
 ```
+c) Config the Docker
 
-6. Turn on the Docker experimental feature and add the following (if daemon.json file does not exist, create it) and then restart the docker service:
+  Turn on the Docker experimental feature and add the following (if daemon.json file does not exist, create it) and then restart the docker service:
 ```bash
 vim /etc/docker/daemon.json (docker daemon configration file)
 
@@ -55,12 +54,16 @@ vim /etc/docker/daemon.json (docker daemon configration file)
 
 service docker restart
 ```
-8. Place/install the [CRIU-HET](https://github.com/systems-nuts/criu-het/wiki)
-
-    [Installation](https://github.com/systems-nuts/criu-het/wiki/CRIUHET-Installation) details
-	   	
-9. **(Option)**[Popcorn-compiler](https://github.com/systems-nuts/popcorn-compiler.git) (branch: criu) - If you want to use Popcorn Compiler (harder)
+	
+4. **(Option)**[Popcorn-compiler](https://github.com/systems-nuts/popcorn-compiler.git) (branch: criu) - If you want to use Popcorn Compiler (harder)
 	
     (Please see [popcorn-compiler/README](https://github.com/systems-nuts/popcorn-compiler/blob/master/README) for machine prerequisites)
 	
     (Please see [popcorn-compiler/INSTALL](https://github.com/systems-nuts/popcorn-compiler/blob/master/INSTALL) for toolchain installation instructions)
+
+## Experiments
+
+We provide three different experiment: 
+1. [[Hello World Docker | Hello World Docker]]
+2. [[Redis Server Docker | Redis Server Docker]]
+3. [[Nginx Server Docker | Nginx Server Docker]]
