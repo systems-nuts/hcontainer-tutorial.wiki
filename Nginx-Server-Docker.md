@@ -16,9 +16,9 @@ cp popcorn-nginx_x86-64 popcorn-nginx
 
 cp -r ../nginx_bin /app	
 
-docker build -t mynginx .
+docker build -t mynginx_x86 .
 
-docker run --cap-add all -d -v /usr/local/nginx/logs/:/usr/local/nginx/logs/ -v /usr/local/nginx/conf/:/usr/local/nginx/conf/ mynginx
+docker run --cap-add all -d -v /usr/local/nginx/logs/:/usr/local/nginx/logs/ -v /usr/local/nginx/conf/:/usr/local/nginx/conf/ mynginx_x86
 
  	4e6f433906d85a874acdc1b3138ffc9389e74e7120e11f5e0aa25dd08d3270f4
 ```
@@ -57,16 +57,18 @@ scp -r simple $target@x86_machine:~
 
 ssh $target@ARM_machine
 
-cp -r test_nginx /app
+cp -r nginx_bin /app
 
-cd test_nginx
+cd nginx_bin
+
+cp -r nginx /usr/local/
 
 cp popcorn-nginx_aarch64 popcorn-nginx
 
-docker build -t mynginx
+docker build -t mynginx_arm .
 
 # Likewise the capabilities and volumn mapping and port mapping can be done in hostconfig and config.v2.json file. 
-docker run --cap-add all -d -v /usr/local/nginx/logs/:/usr/local/nginx/logs/ -v /usr/local/nginx/conf/:/usr/local/nginx/conf/ mynginx
+docker run --cap-add all -d -v /usr/local/nginx/logs/:/usr/local/nginx/logs/ -v /usr/local/nginx/conf/:/usr/local/nginx/conf/ mynginx_arm
 	
 	10877d6d99969b4bdc0a4fc1dc144615cb1e0d1bbbb727324adc7538f473b394
 ```
@@ -74,7 +76,7 @@ Since we run image to create a container, so this time, we need stop it first.
 ```bash
 docker container stop 10877d6d99969b4bdc0a4fc1dc144615cb1e0d1bbbb727324adc7538f473b394
 ```
-Restart the Nginx Container on target Machine
+Copy the transferred recoded checkpoint in /tmp to the sub-directory checkpoints inside the Container directory, then restart the Nginx Container on target Machine
 ```bash
 cp -r ~/simple /var/lib/docker/containers/10877d6d99969b4bdc0a4fc1dc144615cb1e0d1bbbb727324adc7538f473b394/checkpoints
 
