@@ -8,7 +8,7 @@ $ssh-keygen # keep default storage place, just keep click 'return' until done.
 #copy the content of ~/.ssh/id_rsa.pub to another machine ～/.ssh/authorizedi_keys
 ```
 
-3. **The config.sh script will help you to do all following set-ups, with -i flag, it will compile and install criu.** The Script and more detail you can find in [here](https://github.com/systems-nuts/hcontainer-tutorial)
+3. **The config.sh script will help you to do all following set-ups, with -i flag, it will compile and install criu.** The Script and more detail you can find in [here](https://github.com/systems-nuts/hcontainer-tutorial/blob/master/config.sh)
 ```bash
 $ ./config.sh 
 or
@@ -50,3 +50,44 @@ vim /etc/docker/daemon.json (docker daemon configration file)
 ```bash
 service docker restart
 ```
+8. Place/install the following repositories in a different directory on your machine:
+
+	a. CRIU (criu.org)
+	
+	i. Install CRIU dependendies:
+	```bash
+	$ sudo apt-get update && sudo apt-get install -y protobuf-c-compiler libprotobuf-c0-dev protobuf-compiler gcc build-essential bsdmainutils python git-core asciidoc make htop git curl supervisor cgroup-lite libapparmor-dev libseccomp-dev libprotobuf-dev libprotobuf-c0-dev protobuf-c-compiler protobuf-compiler python-protobuf libnl-3-dev libcap-dev libaio-dev apparmor libnet1-dev
+	```
+	ii. Clone the h-containers CRIU fork (version heterogeneous-simplified GitID: 4f92d4ad):
+	```bash
+	$ git clone https://github.com/systems-nuts/criu-het.git
+	```
+		
+	iii. Move to the heterogeneous-simplified branch 
+	```bash
+	$ git checkout heterogeneous-simplified
+	```
+		
+	iv: Make CRIU (Please also see the README file inside the criu repository):
+	```bash
+	cd criu-het # (if not already there)
+	make
+	make install
+	```
+
+	b. *popcorn-compiler* (branch: criu) - If you want to use Popcorn Compiler (harder)
+	
+	(Please see popcorn-compiler/README for machine prerequisites)
+	
+	(Please see popcorn-compiler/INSTALL for toolchain installation instructions)
+	
+	```bash
+	$ git clone  https://github.com/systems-nuts/popcorn-compiler.git
+	$ git checkout criu
+	```
+
+	c. *hcontainer-nginx* - If you want to use the Nginx instance that is already prepared for H-Containers (easier)
+	```bash
+	$git clone https://github.com/systems-nuts/hcontainer-nginx.git
+	Please read the README file inside container-nginx repository to compile and install it
+	```
