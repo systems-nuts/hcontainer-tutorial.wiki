@@ -65,4 +65,3 @@ If it shows running, which means migration successfully, also you can check popc
 ```bash
 docker ps
 ```
-More detail please follow [Tutorial](https://github.com/systems-nuts/hcontainer-tutorial)
