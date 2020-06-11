@@ -55,14 +55,12 @@ vim /etc/docker/daemon.json (docker daemon configration file)
 
 service docker restart
 ```
-8. Place/install the following repositories in your machine:
+8. Place/install the [CRIU-HET](https://github.com/systems-nuts/criu-het/wiki)
 
-	a. [CRIU-HET](https://github.com/systems-nuts/criu-het/wiki)
-
-	CRIU-HET [Installation](https://github.com/systems-nuts/criu-het/wiki/CRIUHET-Installation)
+    [Installation](https://github.com/systems-nuts/criu-het/wiki/CRIUHET-Installation) details
 	   	
-	b. [Popcorn-compiler](https://github.com/systems-nuts/popcorn-compiler.git) (branch: criu) - If you want to use Popcorn Compiler (harder)
+9. **(Option)**[Popcorn-compiler](https://github.com/systems-nuts/popcorn-compiler.git) (branch: criu) - If you want to use Popcorn Compiler (harder)
 	
-	(Please see [popcorn-compiler/README](https://github.com/systems-nuts/popcorn-compiler/blob/master/README) for machine prerequisites)
+    (Please see [popcorn-compiler/README](https://github.com/systems-nuts/popcorn-compiler/blob/master/README) for machine prerequisites)
 	
-	(Please see [popcorn-compiler/INSTALL](https://github.com/systems-nuts/popcorn-compiler/blob/master/INSTALL) for toolchain installation instructions)
+    (Please see [popcorn-compiler/INSTALL](https://github.com/systems-nuts/popcorn-compiler/blob/master/INSTALL) for toolchain installation instructions)
