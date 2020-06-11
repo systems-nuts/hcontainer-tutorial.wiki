@@ -70,10 +70,11 @@ docker run --cap-add all -d -v /usr/local/nginx/logs/:/usr/local/nginx/logs/ -v 
 	
 	10877d6d99969b4bdc0a4fc1dc144615cb1e0d1bbbb727324adc7538f473b394
 ```
+Since we run image to create a container, so this time, we need stop it first.
 ```bash
 docker container stop 10877d6d99969b4bdc0a4fc1dc144615cb1e0d1bbbb727324adc7538f473b394
 ```
-Since we run image to create a container, so this time, we need stop it first.
+Restart the Nginx Container on target Machine
 ```bash
 cp -r ~/simple /var/lib/docker/containers/10877d6d99969b4bdc0a4fc1dc144615cb1e0d1bbbb727324adc7538f473b394/checkpoints
 
