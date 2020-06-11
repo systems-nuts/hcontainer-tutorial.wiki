@@ -1,4 +1,11 @@
-## Prerequisites
+#Get Start
+In order to successfully run the H-Container docker migration experiment, please follow the instructions below. We provided three different experiments. 
+1. Pre-requisites (Current Page)
+2. [[Hello World Docker| Hello World Docker]]
+3. [[Redis Server Docker | Redis Server Docker]]
+4. [[Nginx Server Docker | Nginx Server Docker]]
+
+## Pre-requisites
 
 1. Recommended Systems/AMIs: Linux 4.15.0-1043-aws #45-Ubuntu 18.04 LTS **x86_64** and **aarch64**  **Note: For Ubuntu 20.04 LTS user, the pre-requites packege of CRIU-HET is different, please following this** [Here](https://github.com/systems-nuts/criu-het/wiki/CRIUHET-Installation) 
 
@@ -86,8 +93,3 @@ service docker restart
 	$ git checkout criu
 	```
 
-	c. *hcontainer-nginx* - If you want to use the Nginx instance that is already prepared for H-Containers (easier)
-	```bash
-	$git clone https://github.com/systems-nuts/hcontainer-nginx.git
-	Please read the README file inside container-nginx repository to compile and install it
-	```
