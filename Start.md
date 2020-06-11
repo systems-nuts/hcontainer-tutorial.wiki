@@ -17,9 +17,7 @@ $ ./config.sh
 or
 $ ./config.sh -i 
 ``` 
-a) Install the [CRIU-HET](https://github.com/systems-nuts/criu-het/wiki)
-
-    [Installation](https://github.com/systems-nuts/criu-het/wiki/CRIUHET-Installation) details
+a) Install the CRIU-HET : [Installation](https://github.com/systems-nuts/criu-het/wiki/CRIUHET-Installation) details
 
 b) Install Docker (version 18.09). **Note: Docker version in both machine should be identical**
 ```bash
