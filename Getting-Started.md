@@ -1,4 +1,4 @@
-# Get Start
+
 In order to successfully run the H-Container docker migration experiment, please follow the instructions below. After you acquire all requirements, you can start to test some [experiments](#Experiments)
 
 ## Pre-requisites
