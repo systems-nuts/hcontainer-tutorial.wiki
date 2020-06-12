@@ -27,39 +27,3 @@ H-Containers' compiler toolchain doesn't need the source code to create binaries
 CRIU enables checkpoint and restart among machines with the same CPU. Heterogeneous CRIU extends CRIU to enable migration across ARM and x86 and the contrary. In the following picture a container with 3 applications is depicted. Differently from CRIU, we use a new tool to freeze the applications in the container that we call Popcorn-notify ("notify" in the picture). When the applications are frozen, we take a checkpoint by using standard CRIU, which outputs a set of image files. These files are transformed by our modified CRIU from one ISA format (blue) to the other (yellow), and transferred to another machine where they will be restored with vanilla CRIU.
 
 ![](imgs/hcontainer-criu.png)
-
-## Repos Organization
-
-### Core Components
-* Popcorn Compiler “criu” branch https://github.com/systems-nuts/popcorn-compiler/tree/criu
-    + How to start https://github.com/systems-nuts/popcorn-compiler/blob/master/README
-* CRIU, two different branches based on the usage, for Docker “heterogeneous-simplified” is recommended
-    + https://github.com/systems-nuts/criu-het/tree/crit-in-criu (default branch)
-    + https://github.com/systems-nuts/criu-het/tree/heterogeneous-simplified
-    + How to start https://github.com/systems-nuts/criu-het/wiki
-* Docker scripts and demo https://github.com/systems-nuts/hcontainer-tutorial
-
-### Microbenchmarks
-* https://github.com/systems-nuts/hcontainer-benchmark
-* https://github.com/systems-nuts/hcontainer-micro_benchmark_script
-
-### Benchmarks
-* https://github.com/systems-nuts/hcontainer-nginx
-* https://github.com/systems-nuts/hcontainer-game
-* https://github.com/systems-nuts/hcontainer-gzip
-* https://github.com/systems-nuts/hcontainer-redis
-* https://github.com/systems-nuts/hcontainer-lighttpd
-* https://github.com/systems-nuts/hcontainer-testscript
-
-### Note
-* We don't support mcsema at the moment due to fundamental changes in their repos
-
-# Where to start?
-
-Follow the steps described at [[Start | Start]]  to test H-Container with Docker on Amazon AWS. This version doesn't require mcsema. 
-
-# Contacts
-
-Please contact Antonio Barbalace abarbala@ed.ac.uk
-
-If a H-Containers team member, please use the **github discussion board**
