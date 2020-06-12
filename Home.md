@@ -1,6 +1,17 @@
 # H-Container
 
-Edge computing is a recent computing paradigm that brings cloud services closer to the client. Among other features, edge computing offers extremely low client/server latencies. In order to consistently provide such low latencies, services need to run on edge nodes that are physically as close as possible to the clients. Thus, when a client changes physical location, a service should migrate between edge nodes to maintain proximity. Differently from data centers, edge nodes are often built with CPUs of different Instruction Set Architectures (ISA). Thus, a service that is natively compiled for one ISA cannot migrate to another, which hinders migration to the closest node. 
+H-Container enables containerized applications, natively compiled for a specific ISA, to runtime migrate (similar to VM migration) across compute nodes featuring CPUs of different ISAs, such as ARM and x86. 
+H-Container takes a natively compiled binary (for Linux) and transforms it into a natively compiled set of binaries, one per ISA. Once a binary is started and checkpointed on a machine, it can be restarted on a machine with a different ISA. Thus, enabling runtime migration of applications (note that live-migration is also supported). H-Container supports not just single applications but also entire containers.
+
+H-Container fully integrates with [Docker](www.docker.com). However, at least at the time of writing, Docker supports container checkpoint/restart (with CRIU) on a single machine only, checkpoint/restart among different (heterogeneous-ISA) machines is completely manual. This repository provides the tools and instructions to enable Docker container migration.
+
+# Where to start?
+
+Docker guide
+Follow the steps described at [[Start | Start]]  to test H-Container with Docker on Amazon AWS. This version doesn't require mcsema. 
+
+
+
 
 ## Repos Organization
 
@@ -28,9 +39,6 @@ Edge computing is a recent computing paradigm that brings cloud services closer 
 ### Note
 * We don't support mcsema at the moment due to fundamental changes in their repos
 
-# Where to start?
-
-Follow the steps described at [[Start | Start]]  to test H-Container with Docker on Amazon AWS. This version doesn't require mcsema. 
 
 # Contacts
 
