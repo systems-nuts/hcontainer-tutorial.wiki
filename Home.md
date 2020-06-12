@@ -42,6 +42,5 @@ Follow the steps described at [[Start | Start]]  to test H-Container with Docker
 
 # Contacts
 
-Please contact Antonio Barbalace abarbala@ed.ac.uk
+Please contact Antonio Barbalace abarbala@ed.ac.uk, or Tong Xing toorc123@stevens.edu
 
-If a H-Containers team member, please use the **github discussion board**
