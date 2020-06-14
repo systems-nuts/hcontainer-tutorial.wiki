@@ -15,9 +15,9 @@ The quicker way to start with H-Container is by using our **Docker examples**. T
 
 - **First** [[setup an ARM and an x86 virtual machines|Getting Started]]
 - **Second** run any of our Docker examples
-  - [[Hello-world|Hello World Docker]]
-  - [[Redis|Redis Server Docker]]
-  - [[Nginx|Nginx Server Docker]]
+  - [[Hello-world|Hello World Docker]] (from ARM to x86)
+  - [[Redis|Redis Server Docker]] (from x86 to ARM)
+  - [[Nginx|Nginx Server Docker]] (from x86 to ARM)
 
 
 # Repositories Organization
