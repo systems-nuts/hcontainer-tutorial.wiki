@@ -1,7 +1,7 @@
 
-In order to successfully run the H-Container docker migration experiment, please follow the instructions below. After you acquire all requirements, you can start to test some [experiments](#Experiments)
+H-Containers enables container migration (checkpoint/restart and live-migation), with and without Docker, among any pair of machines (of any ISA, including ARM and x86), running Linux, with **identical** kernel Cgroup configuration. Note that AWS provides kernel images for different ISAs with the same kernel Cgroup configuration.
 
-## Pre-requisites
+## AWS
 
 1. Recommended Systems/AMIs: Linux 4.15.0-1043-aws #45-Ubuntu 18.04 LTS **x86_64** and **aarch64**  <br>**Note: For Ubuntu 20.04 LTS user, the pre-requites package of CRIU-HET is different, please following this** [Here](https://github.com/systems-nuts/criu-het/wiki/CRIUHET-Installation) 
 
