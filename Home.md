@@ -5,13 +5,15 @@ H-Container takes a natively compiled binary (for Linux) and transforms it into 
 
 H-Container fully integrates with [Docker](www.docker.com). However, at least at the time of writing, Docker supports container checkpoint/restart (with CRIU) on a single machine only, checkpoint/restart among different (heterogeneous-ISA) machines is completely manual. This repository provides the tools and instructions to enable Docker container migration.
 
-# Where to start?
+# How to start?
 
-Docker guide
-Follow the steps described at [[Start | Start]]  to test H-Container with Docker on Amazon AWS. This version doesn't require mcsema. 
+The quicker way to start with H-Container is by using our Docker examples. To test H-Container you need an ARM plus x86 setup, either bare-metal (i.e., two different machines), emulated (using QEMU), or cloud-based (e.g., AWS). To run H-Container on AWS using Docker you need to follow the following steps:
 
-
-
+- [Set up an ARM and an x86 virtual machines](Getting Started)
+- Run any of our Docker examples
+  - [Hello-world](Hello World Docker)
+  - [Redis](Redis Server Docker)
+  - [Nginx](Nginx Server Docker)
 
 ## Repos Organization
 
