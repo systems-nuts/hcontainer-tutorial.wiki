@@ -11,7 +11,7 @@ H-Container fully integrates with [Docker](http://www.docker.com). However, at l
 
 # How to Start?
 
-The quicker way to start with H-Container is by using our **Docker examples**. To test H-Container you need an ARM plus x86 setup, either bare-metal (i.e., two different machines), emulated (using QEMU), or cloud-based (e.g., AWS). To run H-Container on AWS using Docker you need to follow the following steps:
+The quicker way to start with H-Container is by using our **Docker examples**. To test H-Container you need an ARM plus x86 setup, either bare-metal (i.e., two different machines), emulated (using QEMU), or cloud-based (e.g., AWS). To run H-Container on **AWS using Docker** you need to follow the following steps:
 
 - **First** [[setup an ARM and an x86 virtual machines|Getting Started Docker]]
 - **Second** run any of our Docker examples
@@ -19,7 +19,7 @@ The quicker way to start with H-Container is by using our **Docker examples**. T
   - [[Redis|Redis Server Docker]] (from x86 to ARM)
   - [[Nginx|Nginx Server Docker]] (from x86 to ARM)
 
-Instructions to run H-Container on bare-metal and QEMU can be found on the [**CRIUHET** Wiki](https://github.com/systems-nuts/criu-het/wiki).
+Instructions to run H-Container on bare-metal and QEMU, and without Docker, can be found on the [**CRIUHET** Wiki](https://github.com/systems-nuts/criu-het/wiki).
 
 # Repositories Organization
 
