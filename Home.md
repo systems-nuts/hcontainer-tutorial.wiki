@@ -1,4 +1,4 @@
-# H-Container
+Welcome to H-Container wiki!
 
 [[H-Container|H Container Overview]] enables containerized applications, natively compiled for a specific ISA, to runtime migrate (similar to VM migration) across compute nodes featuring CPUs of different ISAs, such as ARM and x86. 
 H-Container takes a natively compiled binary (for Linux) and transforms it into a natively compiled set of binaries, one per ISA. Once a binary is started and checkpointed on a machine, it can be restarted on a machine with a different ISA. Thus, enabling runtime migration of applications (note that live-migration is also supported). H-Container supports not just single applications but also entire containers.
@@ -19,6 +19,7 @@ The quicker way to start with H-Container is by using our **Docker examples**. T
   - [[Redis|Redis Server Docker]] (from x86 to ARM)
   - [[Nginx|Nginx Server Docker]] (from x86 to ARM)
 
+Instructions to run H-Container on bare-metal and QEMU can be found on the [**CRIUHET** Wiki](https://github.com/systems-nuts/criu-het/wiki).
 
 # Repositories Organization
 
