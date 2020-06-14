@@ -65,3 +65,26 @@ If it shows running, which means migration successfully, also you can check popc
 ```bash
 docker ps
 ```
+
+
+## Example of using scripts 
+
+We provide scripts that can help you to do migration easily. **Nginx is not support by script**
+The scripts intros:
+1. check.sh will help user check current Cgroup support
+2. builder.sh is helper to build H-container
+3. dump.sh can help you dump the container and recode image, generate the dumped images in current dir, with Container ID and executable file given 
+4. recode.sh is for process dumped images and recode it **this is needed also for manually Docker migrate**
+5. restore.sh is for restore Hcontainer in remote machine
+
+**popcorn.sh** will call these scripts separately.  <br>
+popcorn.sh takes **2 <required arguments\>** and **[2 optional arguments]**  <br>
+**\<container directory\> \<target machine\> \[-p\] \[port:port\]** <br>
+There is more detail if you do **./popcorn.sh -h**  <br>
+This is a simple try of helloworld and redis:
+```bash
+./popcorn.sh ./helloworld x86_machine@10.10.10.10 
+./popcorn.sh ./popcorn-redis arm_machine@10.10.10.10 -p 6379:6379 
+```
+
+
