@@ -58,10 +58,3 @@ service docker restart
     (Please see [popcorn-compiler/README](https://github.com/systems-nuts/popcorn-compiler/blob/master/README) for machine prerequisites)
 	
     (Please see [popcorn-compiler/INSTALL](https://github.com/systems-nuts/popcorn-compiler/blob/master/INSTALL) for toolchain installation instructions)
-
-## Experiments
-
-We provide three different experiments: 
-1. [[Hello World Docker | Hello World Docker]]
-2. [[Redis Server Docker | Redis Server Docker]]
-3. [[Nginx Server Docker | Nginx Server Docker]]
