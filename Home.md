@@ -48,5 +48,5 @@ Instructions to run H-Container on bare-metal and QEMU, and without Docker, can 
 * We don't support mcsema at the moment due to fundamental changes in their repos
 
 # Contacts
-Please contact Antonio Barbalace abarbala@ed.ac.uk, or Tong Xing toorc123@stevens.edu
+Please contact Antonio Barbalace abarbala@ed.ac.uk, or Tong Xing Tong.Xing@ed.ac.uk
 
